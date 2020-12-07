@@ -2,4 +2,4 @@
 * [Features](https://github.com/Chasewhip8/WhipClaim/wiki/Features)
 ***
 ### Configuration
-* [Instalation](https://github.com/Chasewhip8/WhipClaim/wiki/Instalation)
+* [Installation](https://github.com/Chasewhip8/WhipClaim/wiki/Instalation)
