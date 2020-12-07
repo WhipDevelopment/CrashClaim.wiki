@@ -1,8 +1,8 @@
 ![](https://i.imgur.com/g5rKXNp.png)
+[Discord](https://discord.gg/6FU9eCjcrA) | SpigotMC | [Website](https://whips.dev)
 
 Welcome to the WhipClaim wiki, here you will find details about the features offered and detailed guides on how to set up and configure CrashClaim to its fullest potential. 
 
-[Discord](https://discord.gg/6FU9eCjcrA) | SpigotMC | [Website](https://whips.dev)
 ***
 ## Where to start?
 
