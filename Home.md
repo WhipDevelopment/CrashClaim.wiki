@@ -1,3 +1,3 @@
-![](https://i.imgur.com/k6HhTbw.png)
+![](https://i.imgur.com/g5rKXNp.png)
 
 Welcome to the WhipClaim wiki!
