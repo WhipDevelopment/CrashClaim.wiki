@@ -2,7 +2,7 @@
 Purchase a copy and download the latest version [here](https://).
 
 ## Dependencies
-CrashClaim requires our payment library to be installed alongside to bridge the compatibility gap between Vault and other modern payment APIs.
+CrashClaim requires our payment library CrashPayment to be installed alongside to bridge the compatibility gap between Vault and other modern payment APIs.
 
 Download the latest version [here](https://).
 
