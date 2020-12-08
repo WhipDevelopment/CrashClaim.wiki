@@ -3,4 +3,4 @@
 ***
 ### Configuration
 * [Installation](https://github.com/Chasewhip8/WhipClaim/wiki/Installation)
-* [Config](https://github.com/Chasewhip8/WhipClaim/wiki/Installation)
+* [Config](https://github.com/Chasewhip8/WhipClaim/wiki/Config)
