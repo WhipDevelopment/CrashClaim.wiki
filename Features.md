@@ -1,1 +1,1 @@
-test
+This is a somewhat comprehensive page listing all the features currently and upcoming for CrashClaim. Want a feature that isn't here and can be used by a broad range of our users? Request it at our discord [here](https://whips.dev/discord).
