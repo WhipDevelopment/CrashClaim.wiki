@@ -1,7 +1,9 @@
 ## Introduction?
+
 The basic config can be located at `plugins/CrashClaim/config.yml`
 
 When a config option is listed as `one.two`, the file representation will be
+
 ```yml
 one:
   two: value
@@ -9,45 +11,24 @@ one:
 
 Note that most servers will only need to touch the basic config.
 
+## Color Codes
+
+This plugin utilizes [MiniMessage](https://github.com/KyoriPowered/adventure-text-minimessage) a powerful library to bring RGB support. Learn how to use color and formatting tags [here](https://docs.adventure.kyori.net/minimessage.html#the-components).
+
+***Normal color codes will not work.***
+
 ## Config.yml
 
-
-| Option | Default Value | Description |
-| ------------- | ------------- | ------------- |
-| `money-per-block`  | `0.01`  | The amount of currency charged per block of a newly formed claim.  |
-| `disabled-worlds`  | none  | The name of disabled worlds that claiming is prohibited in.  |
-| `visual-type`  | none  | The name of disabled worlds that claiming is prohibited in.  |
-
-
-visualization:
-  visual-type: glow
-  visual-use-highest-block: false
-  alert:
-    type: ACTIONBAR
-    fade-in: 10
-    duration: 1
-    fade-out: 10
-  visual-colors:
-    GOLD: ORANGE_CONCRETE
-    RED: ORANGE_CONCRETE
-    GREEN: ORANGE_CONCRETE
-    YELLOW: ORANGE_CONCRETE
-    DARK_RED: ORANGE_CONCRETE
-    DARK_GREEN: ORANGE_CONCRETE
-    WHITE: ORANGE_CONCRETE
-visualize:
-  visualize-claim-items:
-    world: OAK_FENCE
-    world_nether: OAK_FENCE
-    world_the_end: OAK_FENCE
-events:
-  teleport:
-    ENDER_PEARL: block
-    COMMAND: block
-    PLUGIN: block
-    NETHER_PORTAL: block
-    END_PORTAL: block
-    SPECTATE: block
-    END_GATEWAY: block
-    CHORUS_FRUIT: block
-    UNKNOWN: block
+| Option                                   | Default Value           | Description                                                                                                                                                                                                                                                                                                                                    | Values                                                                                                                                       |
+| ---------------------------------------- | ----------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------- |
+| `money-per-block`                        | `0.01`                  | The amount of currency charged per block of a newly formed claim.                                                                                                                                                                                                                                                                              | double                                                                                                                                       |
+| `disabled-worlds`                        | empty list              | Worlds in which claiming should be totally disabled.<br/>World names are typically the filename of the corosponding world.                                                                                                                                                                                                                     | String[]                                                                                                                                     |
+| `visualization.visual-type`              | `glow`                  | Determines which visualization engine to use.                                                                                                                                                                                                                                                                                                  | `glow \| block`                                                                                                                              |
+| `visualization.visual-use-highest-block` | `false`                 | Determines weather or not to pick the highest block or the current y value of the players feet when visualizing a claim.                                                                                                                                                                                                                       | boolean                                                                                                                                      |
+| `visualization.alet.type`                | `ACTIONBAR`             | Determines where the alert is shown                                                                                                                                                                                                                                                                                                            | [TitleAction](https://github.com/dmulloy2/ProtocolLib/blob/master/src/main/java/com/comphenix/protocol/wrappers/EnumWrappers.java#L129-L134) |
+| `visualization.alert.fade-in`            | `10`                    | Ticks for animation fade in.                                                                                                                                                                                                                                                                                                                   | integer                                                                                                                                      |
+| `visualization.alert.duration`           | `1`                     | Ticks for animation sustain.                                                                                                                                                                                                                                                                                                                   | integer                                                                                                                                      |
+| `visualization.alert.fade-out`           | `10`                    | Ticks for animation fade out.                                                                                                                                                                                                                                                                                                                  | integer                                                                                                                                      |
+| `visualization.visual-colors.*`          | `COLOR: MATERIAL`       | Color to block translation used for visualization mapping.                                                                                                                                                                                                                                                                                     | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)                                                                |
+| `visualization.visualize-claim-items`    | `world_name: OAK_FENCE` | Used to represent different worlds with different tiems inside of claim menus.<br/>The world name is typically the file name of the corosponding world.                                                                                                                                                                                        | [Material](https://hub.spigotmc.org/javadocs/bukkit/org/bukkit/Material.html)                                                                |
+| `events.teleport.*`                      | `EVENT: block`          | Used to determin the behavior of teleports and decide to block or teleport.<br/>`none`: Do not handle this teleport event<br/>`block`: Block the teleport if the player does not have permission to teleport in a claim<br/>`relocate`: Move the layer to the nearest edge of the claim if they do not have permission to teleport in a claim. | `none \| block \| relocate`                                                                                                                  |
