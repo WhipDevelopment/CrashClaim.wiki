@@ -1,5 +1,3 @@
-## Commands
-
 These are all the commands currently supported by CrashClaim along with their permission node and a brief description. Some commands require certain permissions inside the claims.  Parameters wrapped in `[]` are optional and the command will function the same without them. Parameters wrapped in `<>` are generally needed for the command to function. Make sure to remove or replace them when executing the commands in-game
 
 - Users should typically be granted `crashclaim.user.*`
