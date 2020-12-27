@@ -1,9 +1,11 @@
 This is a somewhat comprehensive page listing all the features currently and upcoming for CrashClaim. Want a feature that isn't here and can be used by a broad range of our users? Request it at our discord [here](https://whips.dev/discord).
 
 ## Current Features
+
 Check out a comprehensive video on how to use CrashClaim which shows off many of the features.
 
 ## Current Features
+
 - Sub Claiming
   - Gives players the ability to section off parts of their claim and adjust permissions independently if chosen
 - Advanced Menus
@@ -21,6 +23,7 @@ Check out a comprehensive video on how to use CrashClaim which shows off many of
 - Migration Support
 
 ## Upcoming Features
+
 - Admin Claims
 - Full Translation Support
 - Instructional Video Integration
