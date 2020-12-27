@@ -2,7 +2,7 @@ These are all the commands currently supported by CrashClaim along with their pe
 
 - Users should typically be granted `crashclaim.user.*`
 
-- Staff should typically be granted ``crashclaim.admin.*`
+- Staff should typically be granted `crashclaim.admin.*`
 
 - The `crashclaim.sysadmin.*` node should only be granted in cases where console execution is not available as commands here can be dangerous to perform.
 
