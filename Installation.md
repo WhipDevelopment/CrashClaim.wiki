@@ -1,18 +1,25 @@
 ## Downloading
+
 Purchase a copy and download the latest version [here](https://).
 
 ## Dependencies
-CrashClaim requires our payment library CrashPayment to be installed alongside to bridge the compatibility gap between Vault and other modern payment APIs.
 
-Download the latest version [here](https://).
+| Name         | Description                                                                                                      | Download             |
+| ------------ | ---------------------------------------------------------------------------------------------------------------- | -------------------- |
+| ProtocolLib  | A packet library to improve performance and inter compatability with multiple versions.                          | [download](https://) |
+| CrashPayment | A modern compatibility bridge to ensure payment plugins like Vault stay supported alongside modern alternatives. | [download](https://) |
+
+Make sure to always download the latest compatible version with your server; if there are any version incompatibilities, they will be listed here 
 
 ## Adding to your server
-Place both of the downloaded plugins files inside of your servers `plugins` folder and restart/start the server. 
+
+Place both of the downloaded plugins files inside of your server's `plugins` folder and restart/start the server. 
 It should be noted that this plugin does not support the ability to be reloaded using /reload or other plugins that offer similar functionality. 
 
-If you are planning on migrating claim data from other supported claiming plugins keep your original plugin installed for now.
+If you are plan on migrating claim data from other supported claiming plugins keep your original plugin installed for now.
 
 ## Migrating Data
+
 Migration of data is simple. Make sure the plugin that you are migrating data from is installed and enabled.
 
 1. Run `/migratedata` from in-game or in console, make sure you have the correct permission node if you are executing it from in-game as it differs from any other command. 
