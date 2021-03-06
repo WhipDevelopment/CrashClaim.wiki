@@ -1,8 +1,9 @@
 This is a somewhat comprehensive page listing all the features currently and upcoming for CrashClaim. Want a feature that isn't here and can be used by a broad range of our users? Request it at our discord [here](https://whips.dev/discord).
 
-## Current Features
+## Video
 
 Check out a comprehensive video on how to use CrashClaim which shows off many of the features.
+Coming Soon.
 
 ## Current Features
 
@@ -18,7 +19,7 @@ Check out a comprehensive video on how to use CrashClaim which shows off many of
 - Contribution Tracking
   - Each player's contribution to the claim is tracked and stored, when deleted or resized the correct funds are restored to each player.
 - Advanced Claim Visualization
-  - Pick between block-based or entity based visualization, providing a simple and intuitive viewing experience for players.
+  - Pick between block-based or entity-based visualization, providing a simple and intuitive viewing experience for players.
 - Admin Tools
 - Migration Support
 
