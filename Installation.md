@@ -1,13 +1,13 @@
 ## Downloading
 
-Purchase a copy and download the latest version [here](https://).
+Purchase a copy and download the latest version [here](https://www.spigotmc.org/resources/crashclaim-claiming-plugin.94037/).
 
 ## Dependencies
 
 | Name         | Description                                                                                                      | Download             |
 | ------------ | ---------------------------------------------------------------------------------------------------------------- | -------------------- |
-| ProtocolLib  | A packet library to improve performance and inter compatability with multiple versions.                          | [download](https://) |
-| CrashPayment | A modern compatibility bridge to ensure payment plugins like Vault stay supported alongside modern alternatives. | [download](https://) |
+| ProtocolLib  | A packet library to improve performance and inter compatability with multiple versions.                          | [download](https://www.spigotmc.org/resources/protocollib.1997/) |
+| CrashPayment | A modern compatibility bridge to ensure payment plugins like Vault stay supported alongside modern alternatives. | [download](https://www.spigotmc.org/resources/crashpayment.94069/) |
 
 Make sure to always download the latest compatible version with your server; if there are any version incompatibilities, they will be listed here 
 
