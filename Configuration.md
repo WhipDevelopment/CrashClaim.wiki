@@ -1,3 +1,11 @@
+# Permissions
+Some permissions provide functionality instead of granting access to a command, those of which are listed here. 
+
+| Permission                               | Description                                                                                                                                                                                                                                                                                                                                     |
+| ---------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| crashclaim.admin.bypassonjoin            | Automatically enables bypass mode on join for players with this permission.                                                                                                                                                                                                                                                                       |
+
+# Configs
 The basic config can be located at `plugins/CrashClaim/config.yml`
 
 When a config option is listed as `one.two`, the file representation will be
