@@ -2,7 +2,7 @@ This is a somewhat comprehensive page listing all the features currently and upc
 
 ## Video
 
-Check out a comprehensive video on how to use CrashClaim which shows off many of the features.
+Check out a comprehensive video on how to use CrashClaim, which shows off many of the features.
 Coming Soon.
 
 ## Current Features
@@ -11,13 +11,13 @@ Coming Soon.
   - Gives players the ability to section off parts of their claim and adjust permissions independently if chosen
 - Advanced Menus
   - Simple Menu
-    - Provides a player with the quick and easy ability to adjust permissions without the hassle of advanced flags or tons of buttons although less granular
+    - Provides a player with the quick and easy ability to adjust permissions without the hassle of advanced flags or tons of buttons, although less granular
   - Advanced Menu
     - Provides the ability to granularly adjust permissions to get exactly the level of permission they need.
 - Hierarchy Permission System
-  - Each player will inherit permissions based on the parent claim and their own permission adjustments, sub-claims will grab permissions from their parent claim on a per-node basis if set to neutral. 
+  - Each player will inherit permissions based on the parent claim and their own permission adjustments; sub-claims will grab permissions from their parent claim on a per-node basis if set to neutral. 
 - Contribution Tracking
-  - Each player's contribution to the claim is tracked and stored, when deleted or resized the correct funds are restored to each player.
+  - Each player's contribution to the claim is tracked and stored. When deleted or resized, the correct funds are restored to each player.
 - Advanced Claim Visualization
   - Pick between block-based or entity-based visualization, providing a simple and intuitive viewing experience for players.
 - Admin Tools
