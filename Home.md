@@ -1,7 +1,7 @@
 ![](https://i.imgur.com/g5rKXNp.png)
 [Discord](https://discord.gg/6FU9eCjcrA) | [SpigotMC](https://www.spigotmc.org/resources/crashclaim-claiming-plugin.94037/) | [Website](https://whips.dev)
 
-Welcome to the WhipClaim wiki! You will find details about the features offered and detailed guides on setting up and configuring CrashClaim to its fullest potential. 
+Welcome to the WhipClaim wiki! You will find details about the features offered and detailed guides on setting up and configuring CrashClaim to its full potential. 
 
 ***
 

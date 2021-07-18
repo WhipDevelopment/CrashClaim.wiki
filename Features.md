@@ -7,7 +7,7 @@ Coming Soon.
 
 ## Current Features
 
-- Sub Claiming
+- Subclaiming
   - Gives players the ability to section off parts of their claim and adjust permissions independently if chosen
 - Advanced Menus
   - Simple Menu
