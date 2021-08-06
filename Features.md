@@ -22,9 +22,10 @@ Coming Soon.
   - Pick between block-based or entity-based visualization, providing a simple and intuitive viewing experience for players.
 - Admin Tools
 - Migration Support
+- Full Translation Support
+  - PlaceholderAPI and MiniMessage support in language files as well!
 
 ## Upcoming Features
 
 - Admin Claims
-- Full Translation Support
 - Instructional Video Integration
